@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Code">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans">
+	<link rel="stylesheet" href="./src/style.css">
+	<title>_DigiZoo</title>
+</head>
+
+<body>
+	<header>
+		<h1 class="digizoo">_DigiZoo</h1>
+		<input id="search" type="text" placeholder="Search the zoo..">
+		<div id="cart" class="centered can-hover cart">
+			<p class="cart">Cart</p>
+			<img src="./src/assets/cart.png" alt="Cart">
+			<p id="cart-count" class="cart">0</p>
+		</div>
+	</header>
+
+	<nav class="centered">
+		<h2 class="digizoo">Welcome to _DigiZoo</h2>
+		<hr>
+		<p>
+			This is your one-stop, one-page shop to buy
+			<span class="digizoo">_DigiAnimals</span> for the brand new game,
+			<span class="digizoo">_DigiZoologist</span>!
+		</p>
+		<hr>
+		<p>(The game doesn't actually exist.)</p>
+		<hr>
+		<button id="all" class="group all can-hover">All <span class="digizoo all">_DigiAnimals</span></button>
+		<button id="mammal" class="group mammal can-hover">Mammals</button>
+		<button id="bird" class="group bird can-hover">Birds</button>
+		<button id="fish" class="group fish can-hover">Fish</button>
+		<button id="reptile" class="group reptile can-hover">Reptiles</button>
+		<button id="amphibian" class="group amphibian can-hover">Amphibians</button>
+	</nav>
+
+	<div id="display" class="centered">
+		<div id="no-results">NO RESULTS</div>
+		<div id="cart-info">
+			<h2 class="cart">YOUR CART</h2>
+			<br>
+			<p>You can view your current cart items below and add/remove as needed.</p>
+			<br>
+			<p>You currently have <span class="important"><span id="cart-count2">0</span> <span class="digizoo">_DigiAnimals</span></span> in your cart worth a total of
+			<span class="important"><span id="price">0</span> PHP</span>.</p>
+			<br>
+			<div id="checkout">
+				<div class="centered">
+					<label for="full-name">Full Name</label>
+					<input name="full-name" type="text" value="John Smith" disabled>
+				</div>
+				<div class="centered">
+					<label for="phone">GCash Number</label>
+					<input name="phone" type="text" value="0999 999 9999" disabled>
+				</div>
+				<button id="proceed" class="can-hover">Proceed with Payment</button>
+			</div>
+		</div>
+	</div>
+
+	<footer class="centered">
+		Made by Earl with plain HTML, CSS, and JS via NPM.
+	</footer>
+
+	<script type="module" src="./src/animals.js"></script>
+	<script type="module" src="./src/card_loader.js"></script>
+	<script type="module" src="./src/elements.js"></script>
+	<script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
